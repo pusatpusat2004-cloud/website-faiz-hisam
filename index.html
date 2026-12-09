@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Faiz Hisam</title>
+
+    <style>
+        body {
+            background-color: pink;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 30px 10px;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        hr {
+            width: 90%;
+            border: 1px solid blue;
+        }
+
+        table {
+            width: 500px;
+            max-width: 100%;
+            margin: 25px auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 2px solid black;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            text-align: center;
+            background-color: lightblue;
+        }
+
+        .foto {
+            text-align: center;
+        }
+
+        .foto img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .footer {
+            text-align: center;
+            font-weight: bold;
+        }
+
+        @media (max-width: 550px) {
+            table {
+                font-size: 12px;
+            }
+
+            .foto img {
+                width: 110px;
+                height: 110px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Selamat Datang Di Web Server</h1>
+
+    <hr>
+
+    <table>
+        <tr>
+            <th colspan="3">My Profile</th>
+        </tr>
+
+        <tr>
+            <td rowspan="4" class="foto">
+                <img src="faiz.jpg" alt="Foto Faiz Hisam">
+                <br><br>
+                Ini Adalah Foto Aku :)
+            </td>
+
+            <td>1. Nama</td>
+            <td>Faiz Hisam</td>
+        </tr>
+
+        <tr>
+            <td>2. Kelas</td>
+            <td>03TPLE009</td>
+        </tr>
+
+        <tr>
+            <td>3. Jurusan</td>
+            <td>Teknik Informatika</td>
+        </tr>
+
+        <tr>
+            <td>4. Alamat</td>
+            <td>Kab. Tangerang</td>
+        </tr>
+
+        <tr>
+            <td colspan="3" class="footer">
+                &copy; Faiz Hisam
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
